@@ -1,0 +1,6 @@
+flask==3.1.*
+gunicorn==23.*
+anthropic==0.*
+gspread==6.*
+google-auth==2.*
+requests==2.*
